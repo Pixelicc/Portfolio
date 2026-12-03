@@ -16,7 +16,7 @@
     "@vercel/speed-insights": "^2.1.1",
     "nuxt": "^4.5.2",
     "vue": "^3.5.46",
-    "vue-router": "^5.4.0"
+    "vue-router": "^5.5.3"
   },
   "devDependencies": {
     "@iconify-json/heroicons": "^1.2.3",
