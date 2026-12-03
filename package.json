@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@nuxt/image": "2.2.1",
-    "@nuxt/ui": "4.12.0",
+    "@nuxt/ui": "4.13.1",
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.1.1",
     "nuxt": "^4.5.2",
